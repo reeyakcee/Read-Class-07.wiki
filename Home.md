@@ -32,3 +32,6 @@ Rather, the attack runs entirely in memory using PowerShell, where Microsoft's p
 Threat actors of all skill levels have expanded their capabilities using PowerShell over the last few years. IBM X-Force IRIS has seen cases wherein complete malicious toolkits were contained within PowerShell scripts."
 
 https://www.theregister.com/2019/02/26/malware_ibm_powershell/
+
+Things I want to know More;
+I am looking forward to work as system Architect in future so very excited about the Powershell. 
